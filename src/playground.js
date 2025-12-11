@@ -1,0 +1,16 @@
+import { M, S, A, D } from "./index.js";
+console.log("=== math ===");
+console.log("sum(2,3) =", M.sum(2,3));
+console.log("avg([2,4,6]) =", M.avg([2,4,6]));
+console.log("clamp(12,0,10) =", M.clamp(12,0,10));
+console.log("ratio(25,100) =", M.ratio(25,100));
+console.log("\n=== strings ===");
+console.log('compact(" hola mundo ") =', S.compact(" hola mundo"));
+console.log('title("hola mundo") =', S.title("hola mundo"));
+console.log('slug("Hola Mundo 2025!") =', S.slug("Hola Mundo 2025!"));
+console.log("\n=== arrays ===");
+console.log("unique([1,2,2,3]) =", A.unique([1,2,2,3]));
+console.log("chunk([1,2,3,4,5], 2) =", A.chunk([1,2,3,4,5], 2));
+console.log('groupBy([{t:"A"},{t:"b"},{t:"A"}], x=>x.t) =', A.groupBy([{t:"a"},{t:"b"},{t:"a"}], x=>x.t));
+console.log("\n=== dates ===");
+console.log("ymd() =", D.ymd());
